@@ -15,7 +15,7 @@ def render():
 
 def remove_object(o):
     for layer in world:
-        for o in layer:
+        if o in layer:
             layer.remove(o)
             return
     print('Cannot remove object : not found')
