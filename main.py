@@ -26,10 +26,10 @@ def reset_world():
 
 
     grass_l1 = Grass()
-    game_world.add_object(grass_l1)
+    game_world.add_object(grass_l1, 2)
 
-    grass_l2 = Grass()
-    game_world.add_object(grass_l2,2)
+    grass_l2 = Grass(50)
+    game_world.add_object(grass_l2)
     boy = Boy()
     game_world.add_object(boy,1)
 
