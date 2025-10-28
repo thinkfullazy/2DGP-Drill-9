@@ -13,7 +13,7 @@ class Ball:
         self.velocity = velocity
     def update(self):
         self.x += self.velocity
-        if self.x < self.image.w or self.x > 800 - self.image.w:
+        if self.x < 25 or self.x > 800 - 25:
             game_world.remove_object(self)
     def draw(self):
         self.image.draw(self.x, self.y)
